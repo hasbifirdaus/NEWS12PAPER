@@ -1,0 +1,67 @@
+.top-bar {
+  background-color: #000;
+  color: #fff;
+  font-size: 0.8rem;
+  height: 2rem;
+  display: flex;
+  align-items: center;
+}
+
+.top-bar .container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  padding: 0 2rem;
+}
+
+.top-bar-first {
+  display: flex;
+  gap: 1.8rem;
+}
+
+.top-bar-left,
+.top-bar-right {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.weather {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.temp {
+  font-weight: bold;
+}
+
+.date {
+  color: #ccc;
+}
+
+.top-menu {
+  list-style: none;
+  display: flex;
+  gap: 1rem;
+  margin-right: 3rem;
+}
+
+.top-menu li a {
+  color: #fff;
+}
+
+.top-menu a:hover {
+  color: #4db2ec;
+}
+
+.social-icons {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.social-icons a {
+  color: #fff;
+  font-size: 0.8rem;
+}
