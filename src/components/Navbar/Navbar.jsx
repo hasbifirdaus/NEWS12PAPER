@@ -5,7 +5,7 @@ function Navbar() {
     <header className="main-header">
       {/* Top Bar (bagian hitam) */}
       <div className="top-bar">
-        <div className="top-bar-box container">
+        <div className="top-bar-box navbar-container">
           <div className="top-bar-first">
             {/* Weather & date */}
             <div className="top-bar-left">
@@ -51,7 +51,7 @@ function Navbar() {
 
       {/* Logo Section */}
       <div className="logo-section">
-        <div className="container">
+        <div className="navbar-container">
           <div className="logo">
             <img src="/logo-news12paper.png" alt="logo" />
           </div>
@@ -60,7 +60,7 @@ function Navbar() {
 
       {/* Main Menu */}
       <nav className="main-nav">
-        <div className="main-nav-box container">
+        <div className="main-nav-box navbar-container">
           <ul className="nav-links">
             <li className="active">
               <a href="#">NEWS</a>
