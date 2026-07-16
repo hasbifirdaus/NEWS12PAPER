@@ -45,11 +45,11 @@
   border: 1px solid #d1d5db;
   background: transparent;
   padding: 3px 6px;
-  cursor: pointer;
 }
 
 .ticker-btn i {
   color: #d1d5db;
+  cursor: pointer;
 }
 
 .hero-grid {

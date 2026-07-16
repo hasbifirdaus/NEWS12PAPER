@@ -1,0 +1,14 @@
+.main-feature__container {
+  max-width: 1200px;
+  width: 100%;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 4rem;
+}
+
+.main-feature__content-left {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+}
